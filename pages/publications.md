@@ -6,6 +6,8 @@ Bold names are first author publications
 
 ## 2026
 
+{{pubcard overcoming_scattering}}
+
 {{pubcard TVAM_chip}}
 
 {{pubcard antagonistic_TVAM}}

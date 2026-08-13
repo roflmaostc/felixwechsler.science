@@ -1,0 +1,8 @@
+title      = "Overcoming Scattering in High-Cell-Density Tomographic Volumetric Bioprinting Using Computational Light Optimization"
+authors    = "Qianyi Zhang, Felix Wechsler, Viola Sgarminato, Christophe Moser, Riccardo Rizzo"
+venue      = "arXiv preprint, 2026"
+link       = "https://arxiv.org/abs/2608.05347"
+link_label = "arxiv:2608.05347"
+desc       = "A computational light optimization framework using physically based inverse rendering to compensate for light scattering in high-cell-density tomographic volumetric bioprinting, enabling vascular channel fabrication at cell densities up to 4.1×10⁷ cells mL⁻¹"
+image      = "/assets/scattering.jpg"
+
