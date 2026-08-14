@@ -1,5 +1,5 @@
 @def title = "Felix Wechsler"
-[@def](@def) tags = ["syntax", "code"]
+@def tags = ["syntax", "code"]
 
 # About 
 
