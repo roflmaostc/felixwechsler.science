@@ -3,24 +3,61 @@
 
 # About 
 
-
-<!-- raw html to allow a responsive row  -->
 ~~~
-<div class="row">
-  <div class="column left">
-    <img src="assets/Felix_Wechsler_2022s.JPG">
+<style>
+  .intro-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    margin: 1.5rem 0;
+  }
+  .intro-photo {
+    flex: 0 0 300px;
+    text-align: center;
+  }
+  .intro-photo img {
+    width: 100% !important;
+    max-width: 300px !important;
+    height: auto !important;
+    border: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    background: none !important;
+    box-shadow: none !important;
+    border-radius: 0 !important;
+  }
+  .intro-text {
+    flex: 1 1 350px;
+  }
+  @media (max-width: 700px) {
+    .intro-photo { flex-basis: 100%; }
+    .intro-photo img { max-width: 260px !important; }
+  }
+</style>
+
+<div class="intro-row">
+  <div class="intro-photo">
+    <img src="assets/Felix_Wechsler_2022s.JPG" alt="Felix Wechsler">
   </div>
-  <div class="column right">
-    I'm Felix Wechsler (he/him) and I'm passionate about combining optics with computer science (preferably <a href="https://julialang.org/">Julia Lang</a>).
-<p  >In 2023, I started as doctoral candidate at <a href="https://www.epfl.ch/labs/lapd/">EPFL in Lausanne</a> in the LAPD led by Christophe Moser.
-    I work on computational tools to improve <a href="https://www.youtube.com/watch?v=w6weg4noMIY">Tomographic</a> and Holographic 3D Printing.
-    <p>Outside of academia, I enjoy <a href="https://www.strava.com/athletes/100197734">cycling</a> (last <a href="https://mallorca312.com/">Mallorca 312 2026</a>) and playing <a href="https://www.flyhigh.ultimate.ch/">Ultimate Frisbee</a>. Besides that, I'm involved in the <a href="https://www.orpheus-verein.de/de/">Orpheus e.V.</a> to prepare pupils participating at physics competitions. And I'm teaching at the <a href="https://jgw-ev.de/">sustainability camp</a>.
-    <p>Within the EPFL community, I help promote the Julia programming language through the <a href="https://go.epfl.ch/julia">Julia EPFL community</a>.</p>
-    Don't hesitate to reach out to me (see bottom of this page)! 
+  <div class="intro-text">
+    <p>Hi, I'm Felix Wechsler (he/him)! <b>I do sculpting with light</b>: I write code, preferably in <a href="https://julialang.org/">Julia</a>, that shapes light into objects via 3D printing.</p>
+
+    <p>Since 2023, I've been a doctoral candidate in the <a href="https://www.epfl.ch/labs/lapd/">LAPD at EPFL</a>, led by Christophe Moser.
+    I develop computational tools for <a href="https://www.youtube.com/watch?v=w6weg4noMIY">tomographic</a> and holographic 3D printing, which prints whole objects in seconds by shaping light inside resin.</p>
+
+    <p><b>I'm also passionate about teaching.</b>
+    I prepare pupils for physics competitions with <a href="https://www.orpheus-verein.de/de/">Orpheus e.V.</a> and teach at the <a href="https://jgw-ev.de/">sustainability camp</a>.
+    The <a href="https://www.iypt.org/">International Young Physicists' Tournament (IYPT)</a> got me into physics, and I've taken part in it as a <b>participant</b>, a <b>team leader</b> and a <b>juror</b>.
+    I also organized the <a href="https://www.gypt.org/">German selection tournament</a> for three years.</p>
+
+    <p>I also help run the <a href="https://go.epfl.ch/julia">Julia EPFL community</a>. In my free time I go <a href="https://www.strava.com/athletes/100197734">cycling</a> (most recently the <a href="https://mallorca312.com/">Mallorca 312</a>), play <a href="https://www.flyhigh.ultimate.ch/">Ultimate Frisbee</a> and juggle. My favourite combination is <a href="https://en.wikipedia.org/wiki/Joggling">joggling</a>: juggling while jogging.</p>
+
+    <p>Feel free to reach out (see bottom of this page)!</p>
   </div>
 </div>
 ~~~
-
 
 
 # News
