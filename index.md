@@ -39,7 +39,7 @@
 
 <div class="intro-row">
   <div class="intro-photo">
-    <img src="assets/Felix_Wechsler_2022s.JPG" alt="Felix Wechsler">
+    <img src="assets/picture.jpeg" alt="Felix Wechsler">
   </div>
   <div class="intro-text">
     <p>Hi, I'm Felix Wechsler (he/him)! <b>I do sculpting with light</b>: I write code, preferably in <a href="https://julialang.org/">Julia</a>, that shapes light into objects via 3D printing.</p>
