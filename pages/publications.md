@@ -4,17 +4,19 @@
 
 Bold names are first author publications
 
+## 2027
+
+{{pubcard 2PP_TVAM}}
+
 ## 2026
 
 {{pubcard overcoming_scattering}}
 
+* Ali Eftekhari, Qianyi Zhang, Shahla Radmehr, Felix Wechsler, Riccardo Rizzo, Ville Santala, Minna Kellomäki, Alexander Efimov, Timo Laaksonen, Christophe Moser. Red-Light Tomographic Volumetric 3D Printing in Seconds for Fabrication of Colorless Structures. Advanced Materials Technologies, e71425 (2026). [doi:10.1002/admt.71425](https://advanced.onlinelibrary.wiley.com/doi/10.1002/admt.71425)
+
 {{pubcard TVAM_chip}}
 
 {{pubcard antagonistic_TVAM}}
-
-* Ali Eftekhari, Qianyi Zhang, Shahla Radmehr, Felix Wechsler, Riccardo Rizzo, Ville Santala, Minna Kellomäki, Alexander Efimov, Timo Laaksonen, Christophe Moser. Red-Light Tomographic Volumetric 3D Printing in Seconds for Fabrication of Colorless Structures. [ChemRxiv preprint](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15004285/v5) 
-
-{{pubcard 2PP_TVAM}}
 
 {{pubcard overprinting}}
 

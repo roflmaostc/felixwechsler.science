@@ -1,10 +1,37 @@
 # News
 
 
+## 2027
+* Our multiscale two-photon and single-photon TVAM printer is now published in [Light: Advanced Manufacturing](https://www.light-am.com/article/doi/10.37188/lam.2027.004)!
+
+## December '26
+* Overcoming scattering in high-cell-density TVAM bioprinting is now published in [Advanced Science](https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79326)!
+
+## October '26
+* Red-light TVAM for printing colorless structures in seconds is now published in [Advanced Materials Technologies](https://advanced.onlinelibrary.wiley.com/doi/10.1002/admt.71425)!
+
+## August '26
+* TVAM-in-a-chip got [published in Wiley Advanced Healthcare Materials](https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/adhm.71504).
+
+## July '26
+* We released a dual color antagonistic TVAM [preprint](https://chemrxiv.org/doi/abs/10.26434/chemrxiv.15006647/v1).
+* The Pandoro effect in Tomographic Volumetric Additive Manufacturing is accepted [in Biofabrication!](https://iopscience.iop.org/article/10.1088/1758-5090/ae8a84/meta)
+* I present Holographic printing at SIGGRAPH in LA in July 2026: [Single-View Holographic Volumetric 3D Printing with Coupled Differentiable Wave-Optical and Photochemical Optimization](https://dl.acm.org/doi/10.1145/3811332)
+
+## June '26
+* Overprinting with TVAM is now published in [Nature Communications](https://www.nature.com/articles/s41467-026-73477-3) in June 2026!
+
+## May '26
+* I am visiting Stanford from May until September!
+
 ## March '26
 * We are going to attend [Photonics Europe](https://spie.org/photonics-europe/presentation/Overprinting-with-Tomographic-Volumetric-Additive-Manufacturing-using-Dr-TVAM/14082-36) in Strasbourg from 12th to 16th of April and [TERMIS2026](https://eu2026.termis.org/) in Mallorca from 21st to 24th of April.
 
+## January '26
+* I am looking for potential postdoctoral positions starting from summer 2027. I am interested in anything around physical & chemical modelling of VAM processes and/or potential bio applications.
+
 ## September and October '25
+* I received the best talk award at [3DAM conference](https://3dam-conference.com/). However, I rejected it because of financial sponsorship by Elsevier. See [here](https://www.linkedin.com/posts/felix-wechsler_i-rejected-an-elsevier-sponsored-best-talk-activity-7431673941246603264-c3uK?utm_source=share&utm_medium=member_desktop&rcm=ACoAAA756JMBrITExbZ2L3rXb4EeHtFzhscC78c) my reasoning.
 * I am attending [OptoFluidiX 2025](https://home.uni-leipzig.de/~physik/sites/optofluidix2025/wp-content/uploads/sites/13/2025/09/List-of-Posters.pdf) in Leipzig from 16th - 18th of September.
 * We present our overprinting work at [3D Additive Manufacturing](https://3dam-conference.com/wp-content/uploads/2025/09/3Dam2025_PROGRAM.pdf)  in San Sebastian from 7th to 10th of October.
 

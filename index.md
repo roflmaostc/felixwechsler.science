@@ -61,14 +61,15 @@
 
 
 # News
-* **[August '26]** New preprint to overcome scattering in TVAM on [arXiv](https://arxiv.org/abs/2608.05347).
+* **[2027]** Our multiscale two-photon and single-photon TVAM printer is now published in [Light: Advanced Manufacturing](https://www.light-am.com/article/doi/10.37188/lam.2027.004)!
+* **[December '26]** Overcoming scattering in high-cell-density TVAM bioprinting is now published in [Advanced Science](https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79326)!
+* **[October '26]** Red-light TVAM for printing colorless structures in seconds is now published in [Advanced Materials Technologies](https://advanced.onlinelibrary.wiley.com/doi/10.1002/admt.71425)!
 * **[August '26]** TVAM-in-a-chip got [published in Wiley Advanced Healthcare Materials](https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/adhm.71504).
 * **[July '26]** We released a dual color antagonistic TVAM [preprint](https://chemrxiv.org/doi/abs/10.26434/chemrxiv.15006647/v1).  
-* **[July '26]** Our multiscale 2 photon and TVAM single photon printer is accepted at Light: Science & Applications! [Preprint here](https://arxiv.org/abs/2601.13457). 
 * **[July '26]** The Pandoro effect in Tomographic Volumetric Additive Manufacturing is accepted [in Biofabrication!](https://iopscience.iop.org/article/10.1088/1758-5090/ae8a84/meta)
 * **[July '26]** I present Holographic printing at SIGGRAPH in LA in July 2026: [Single-View Holographic Volumetric 3D Printing with Coupled Differentiable Wave-Optical and Photochemical Optimization](https://dl.acm.org/doi/10.1145/3811332)
-* **[May '26]** I am visiting Stanford from May until September!
 * **[June '26]** Overprinting with TVAM is now published in [Nature Communications](https://www.nature.com/articles/s41467-026-73477-3) in June 2026!
+* **[May '26]** I am visiting Stanford from May until September!
 * **[Jan '26]** I am looking for potential postdoctoral positions starting from summer 2027. I am interested in anything around physical & chemical modelling of VAM processes and/or potential bio applications.
 * **[Sep '25]** I received the best talk award at [3DAM conference](https://3dam-conference.com/). However, I rejected it because of financial sponsorship by Elsevier. See [here](https://www.linkedin.com/posts/felix-wechsler_i-rejected-an-elsevier-sponsored-best-talk-activity-7431673941246603264-c3uK?utm_source=share&utm_medium=member_desktop&rcm=ACoAAA756JMBrITExbZ2L3rXb4EeHtFzhscC78c) my reasoning.
 
