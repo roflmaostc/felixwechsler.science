@@ -62,6 +62,7 @@
 
 # News
 * **[2027]** Our multiscale two-photon and single-photon TVAM printer is now published in [Light: Advanced Manufacturing](https://www.light-am.com/article/doi/10.37188/lam.2027.004)!
+* **[December '26]** New preprint on overcoming oxygen depletion in high-cell-density TVAM bioprinting on [bioRxiv](https://www.biorxiv.org/content/10.64898/2026.12.28.777081v1)!
 * **[December '26]** Overcoming scattering in high-cell-density TVAM bioprinting is now published in [Advanced Science](https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79326)!
 * **[October '26]** Red-light TVAM for printing colorless structures in seconds is now published in [Advanced Materials Technologies](https://advanced.onlinelibrary.wiley.com/doi/10.1002/admt.71425)!
 * **[August '26]** TVAM-in-a-chip got [published in Wiley Advanced Healthcare Materials](https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/adhm.71504).

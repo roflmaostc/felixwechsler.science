@@ -5,6 +5,7 @@
 * Our multiscale two-photon and single-photon TVAM printer is now published in [Light: Advanced Manufacturing](https://www.light-am.com/article/doi/10.37188/lam.2027.004)!
 
 ## December '26
+* New preprint on overcoming oxygen depletion in high-cell-density TVAM bioprinting on [bioRxiv](https://www.biorxiv.org/content/10.64898/2026.12.28.777081v1)!
 * Overcoming scattering in high-cell-density TVAM bioprinting is now published in [Advanced Science](https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79326)!
 
 ## October '26
